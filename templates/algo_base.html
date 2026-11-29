@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-head">
+  <h1>{% block h1 %}{% endblock %}</h1>
+  <p class="sub">{% block lead %}{% endblock %} <span class="chip c">{% block cx %}{% endblock %}</span></p>
+</div>
+
+<div class="layout">
+  <section class="card">
+    <div class="step"><i>1</i> Choose a bundled dataset</div>
+    <select id="dataset">
+      <option value="">Select a dataset...</option>
+      {% for d in datasets %}<option value="{{ d.name }}">{{ d.label }}</option>{% endfor %}
+    </select>
+    <div class="step"><i>2</i> Or upload your own .txt file</div>
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept=".txt">
+      <span id="dropText">Click to browse or drop a .txt file here</span>
+    </label>
+    <div class="step"><i>3</i> Preview</div>
+    <div class="meta" id="meta"></div>
+    <pre class="preview" id="preview">Nothing selected yet.</pre>
+    <div class="err" id="inputErr"></div>
+    <div style="margin-top:18px"><button class="btn primary" id="run" disabled>&#9654; Run algorithm</button></div>
+  </section>
+
+  <section class="card">
+    <div class="row"><h3>Results</h3><div class="status"><span class="pill" id="pill">Idle</span></div></div>
+    <div class="bar" id="bar"><span></span></div>
+    <div id="result"><div class="empty">Pick a dataset and press Run to see results.</div></div>
+  </section>
+</div>
+
+<section class="card viz">
+  <h3>Visualization</h3>
+  {% block viz %}<div class="ph">Step-by-step visualization arrives in the next phase.</div>{% endblock %}
+</section>
+
+<section class="card viz" id="results">
+  <div class="row">
+    <div><h3>Experimental results</h3><p class="sub">Runs the algorithm on all {{ datasets|length }} bundled datasets (best of 3 timings) and checks each result. Click a row to load that dataset.</p></div>
+    <button class="btn" id="runAll">Run all datasets</button>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Dataset</th><th>Input size</th><th>Execution time</th><th>Recursive calls</th><th>Result</th><th>Correct</th></tr></thead>
+    <tbody id="tbody"><tr><td colspan="6" class="na">No results yet. Press "Run all datasets".</td></tr></tbody>
+  </table></div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>window.ALGO = "{% block algo %}{% endblock %}";</script>
+<script src="{{ url_for('static', filename='js/common.js') }}"></script>
+{% block pagejs %}{% endblock %}
+{% endblock %}

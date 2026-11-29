@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>Divide &amp; Conquer <span class="grad">Algorithm Visualizer</span></h1>
+  <p>See how two classic Divide and Conquer algorithms work step by step: split the problem, solve the parts, combine the answers. Run them on 20 datasets or your own files.</p>
+  <a class="btn primary" href="{{ url_for('page_closest_pair') }}">Start with Closest Pair</a>
+  <a class="btn" href="{{ url_for('page_karatsuba') }}">Try Karatsuba</a>
+</section>
+
+<section class="stats">
+  <div class="card stat"><b>2</b><span>Algorithms</span></div>
+  <div class="card stat"><b>{{ cp|length + kb|length }}</b><span>Ready datasets</span></div>
+  <div class="card stat"><b class="mono">n log n</b><span>Closest pair</span></div>
+  <div class="card stat"><b class="mono">n^1.585</b><span>Karatsuba</span></div>
+</section>
+
+<section class="two">
+  <a class="card algo-card" href="{{ url_for('page_closest_pair') }}">
+    <div class="icon" style="background:rgba(56,189,248,.14)">&#9678;</div>
+    <h2>Closest Pair of Points</h2>
+    <p>Finds the two nearest points among thousands by splitting the plane in half, solving each side, then checking only the narrow strip around the dividing line.</p>
+    <div class="facts"><span class="chip c">O(n log n)</span>
+      <span class="chip">{{ cp|length }} datasets</span>
+      {% if cp %}<span class="chip">{{ '{:,}'.format(cp[0].size) }} to {{ '{:,}'.format(cp[-1].size) }} points</span>{% endif %}</div>
+    <span class="btn primary">Open visualizer</span>
+  </a>
+  <a class="card algo-card" href="{{ url_for('page_karatsuba') }}">
+    <div class="icon" style="background:rgba(167,139,250,.16)">&#10005;</div>
+    <h2>Karatsuba Multiplication</h2>
+    <p>Multiplies huge integers using 3 recursive multiplications of half-size numbers instead of 4, which makes it faster than the schoolbook method.</p>
+    <div class="facts"><span class="chip c">O(n^1.585)</span>
+      <span class="chip">{{ kb|length }} datasets</span>
+      {% if kb %}<span class="chip">{{ '{:,}'.format(kb[0].size) }} to {{ '{:,}'.format(kb[-1].size) }} digits</span>{% endif %}</div>
+    <span class="btn primary">Open visualizer</span>
+  </a>
+</section>
+
+<div class="section-title">Quick navigation</div>
+<section class="quick">
+  <a href="{{ url_for('page_closest_pair') }}"><b>Closest Pair</b><span>Run and inspect</span></a>
+  <a href="{{ url_for('page_karatsuba') }}"><b>Karatsuba</b><span>Run and inspect</span></a>
+  <a href="{{ url_for('page_closest_pair') }}#results"><b>Experiments</b><span>Results on all datasets</span></a>
+  <a href="{{ url_for('page_analysis') }}"><b>Analysis</b><span>Performance comparison</span></a>
+</section>
+{% endblock %}

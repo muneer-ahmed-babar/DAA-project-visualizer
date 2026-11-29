@@ -1,0 +1,32 @@
+{% extends "algo_base.html" %}
+{% block title %}Closest Pair of Points{% endblock %}
+{% block h1 %}Closest Pair of Points{% endblock %}
+{% block lead %}Split by x, solve both halves, then check the strip. Theoretical time:{% endblock %}
+{% block cx %}O(n log n){% endblock %}
+{% block algo %}closest_pair{% endblock %}
+{% block viz %}
+<p class="sub">Run the algorithm, then step through it. Scroll to zoom, drag to pan, double-click to reset the view, hover a point for its coordinates.</p>
+<div class="vtool">
+  <button class="btn" id="vReset" disabled>&#10226; Reset</button>
+  <button class="btn" id="vBack" disabled>&#9664; Back</button>
+  <button class="btn primary" id="vPlay" disabled>&#9654; Play</button>
+  <button class="btn" id="vStep" disabled>Step &#9654;</button>
+  <button class="btn" id="vEnd" disabled>End &#9197;</button>
+  <label class="speed">Speed <input type="range" id="vSpeed" min="1" max="100" value="12"></label>
+  <span class="sub mono" id="vCount"></span>
+</div>
+<div class="canvas-wrap">
+  <canvas id="cv"></canvas><div class="tip" id="tip"></div>
+  <div class="vempty" id="vEmpty">Run the algorithm to load the animation.</div>
+</div>
+<div class="vinfo" id="vInfo">Waiting for a run.</div>
+<div class="legend">
+  <span><i style="background:#7384a8"></i>Point</span>
+  <span><i style="background:#38bdf8"></i>Left half</span>
+  <span><i style="background:#a78bfa"></i>Right half</span>
+  <span><i style="background:#fbbf24"></i>Strip points</span>
+  <span><i style="background:#34d399"></i>Best pair so far</span>
+  <span><i style="background:#f472b6"></i>Final closest pair</span>
+</div>
+{% endblock %}
+{% block pagejs %}<script src="{{ url_for('static', filename='js/closest_pair.js') }}"></script>{% endblock %}

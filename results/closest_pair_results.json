@@ -1,0 +1,92 @@
+[
+  {
+    "dataset": "input_01.txt",
+    "size": 150,
+    "time_ms": 0.3605550000003177,
+    "recursive_calls": 127,
+    "verified": true,
+    "distance_calcs": 176,
+    "result": "d = 12.0416"
+  },
+  {
+    "dataset": "input_02.txt",
+    "size": 250,
+    "time_ms": 0.6723660000034215,
+    "recursive_calls": 243,
+    "verified": true,
+    "distance_calcs": 286,
+    "result": "d = 18.1108"
+  },
+  {
+    "dataset": "input_03.txt",
+    "size": 500,
+    "time_ms": 1.4879990000054022,
+    "recursive_calls": 487,
+    "verified": true,
+    "distance_calcs": 556,
+    "result": "d = 2.8284"
+  },
+  {
+    "dataset": "input_04.txt",
+    "size": 750,
+    "time_ms": 2.237446999998838,
+    "recursive_calls": 511,
+    "verified": true,
+    "distance_calcs": 1009,
+    "result": "d = 21.4009"
+  },
+  {
+    "dataset": "input_05.txt",
+    "size": 1000,
+    "time_ms": 7.055751000009991,
+    "recursive_calls": 975,
+    "verified": true,
+    "distance_calcs": 1133,
+    "result": "d = 7.0711"
+  },
+  {
+    "dataset": "input_06.txt",
+    "size": 2000,
+    "time_ms": 15.044556000006537,
+    "recursive_calls": 1951,
+    "verified": true,
+    "distance_calcs": 2293,
+    "result": "d = 26.6833"
+  },
+  {
+    "dataset": "input_07.txt",
+    "size": 3000,
+    "time_ms": 18.319592000011653,
+    "recursive_calls": 2047,
+    "verified": true,
+    "distance_calcs": 4188,
+    "result": "d = 10.1980"
+  },
+  {
+    "dataset": "input_08.txt",
+    "size": 5000,
+    "time_ms": 37.79649799999163,
+    "recursive_calls": 4095,
+    "verified": true,
+    "distance_calcs": 6424,
+    "result": "d = 8.4853"
+  },
+  {
+    "dataset": "input_09.txt",
+    "size": 7500,
+    "time_ms": 57.908048999991024,
+    "recursive_calls": 6807,
+    "verified": true,
+    "distance_calcs": 9072,
+    "result": "d = 7.2801"
+  },
+  {
+    "dataset": "input_10.txt",
+    "size": 10000,
+    "time_ms": 84.88130400000671,
+    "recursive_calls": 8191,
+    "verified": true,
+    "distance_calcs": 12975,
+    "result": "d = 16.4012"
+  }
+]

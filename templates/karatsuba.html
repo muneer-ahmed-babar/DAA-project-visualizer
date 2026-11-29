@@ -1,0 +1,32 @@
+{% extends "algo_base.html" %}
+{% block title %}Karatsuba Multiplication{% endblock %}
+{% block h1 %}Karatsuba Integer Multiplication{% endblock %}
+{% block lead %}3 recursive products instead of 4. Theoretical time:{% endblock %}
+{% block cx %}O(n^1.585){% endblock %}
+{% block algo %}karatsuba{% endblock %}
+{% block viz %}
+<p class="sub">Run the algorithm, then step through the recursion. Click any node in the tree to see its exact split, z0, z1, z2 and combine calculation. The tree draws the first 4 levels; deeper levels repeat the same pattern.</p>
+<div class="vtool">
+  <button class="btn" id="vReset" disabled>&#10226; Reset</button>
+  <button class="btn" id="vBack" disabled>&#9664; Back</button>
+  <button class="btn primary" id="vPlay" disabled>&#9654; Play</button>
+  <button class="btn" id="vStep" disabled>Step &#9654;</button>
+  <button class="btn" id="vEnd" disabled>End &#9197;</button>
+  <label class="speed">Speed <input type="range" id="vSpeed" min="1" max="100" value="25"></label>
+  <span class="sub mono" id="vCount"></span>
+</div>
+<div class="treewrap"><svg id="tree"></svg>
+  <div class="vempty" id="vEmpty">Run the algorithm to load the recursion tree.</div></div>
+<div class="vinfo" id="vInfo">Waiting for a run.</div>
+<div class="legend">
+  <span><i style="background:#3a4666"></i>Not reached yet</span>
+  <span><i style="background:#38bdf8"></i>Split done, waiting for children</span>
+  <span><i style="background:#34d399"></i>Result computed</span>
+  <span><i style="background:#fff"></i>Current step</span>
+  <span><i style="background:#38bdf8"></i>z0 = low &times; low</span>
+  <span><i style="background:#a78bfa"></i>z2 = high &times; high</span>
+  <span><i style="background:#fbbf24"></i>z1 = (sums) product</span>
+</div>
+<div class="detail card" id="detail"><h4>Node details</h4><p class="sub">Click a node in the tree.</p></div>
+{% endblock %}
+{% block pagejs %}<script src="{{ url_for('static', filename='js/karatsuba.js') }}"></script>{% endblock %}
