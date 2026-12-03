@@ -2,7 +2,7 @@
   {
     "dataset": "input_01.txt",
     "size": 150,
-    "time_ms": 0.3605550000003177,
+    "time_ms": 0.6633000000419997,
     "recursive_calls": 127,
     "verified": true,
     "distance_calcs": 176,
@@ -11,7 +11,7 @@
   {
     "dataset": "input_02.txt",
     "size": 250,
-    "time_ms": 0.6723660000034215,
+    "time_ms": 3.5424000000148226,
     "recursive_calls": 243,
     "verified": true,
     "distance_calcs": 286,
@@ -20,7 +20,7 @@
   {
     "dataset": "input_03.txt",
     "size": 500,
-    "time_ms": 1.4879990000054022,
+    "time_ms": 3.6383999999998196,
     "recursive_calls": 487,
     "verified": true,
     "distance_calcs": 556,
@@ -29,7 +29,7 @@
   {
     "dataset": "input_04.txt",
     "size": 750,
-    "time_ms": 2.237446999998838,
+    "time_ms": 4.326300000002448,
     "recursive_calls": 511,
     "verified": true,
     "distance_calcs": 1009,
@@ -38,7 +38,7 @@
   {
     "dataset": "input_05.txt",
     "size": 1000,
-    "time_ms": 7.055751000009991,
+    "time_ms": 11.133700000073077,
     "recursive_calls": 975,
     "verified": true,
     "distance_calcs": 1133,
@@ -47,7 +47,7 @@
   {
     "dataset": "input_06.txt",
     "size": 2000,
-    "time_ms": 15.044556000006537,
+    "time_ms": 18.413600000030783,
     "recursive_calls": 1951,
     "verified": true,
     "distance_calcs": 2293,
@@ -56,7 +56,7 @@
   {
     "dataset": "input_07.txt",
     "size": 3000,
-    "time_ms": 18.319592000011653,
+    "time_ms": 22.871799999848008,
     "recursive_calls": 2047,
     "verified": true,
     "distance_calcs": 4188,
@@ -65,7 +65,7 @@
   {
     "dataset": "input_08.txt",
     "size": 5000,
-    "time_ms": 37.79649799999163,
+    "time_ms": 50.919100000101025,
     "recursive_calls": 4095,
     "verified": true,
     "distance_calcs": 6424,
@@ -74,7 +74,7 @@
   {
     "dataset": "input_09.txt",
     "size": 7500,
-    "time_ms": 57.908048999991024,
+    "time_ms": 113.77870000001167,
     "recursive_calls": 6807,
     "verified": true,
     "distance_calcs": 9072,
@@ -83,7 +83,7 @@
   {
     "dataset": "input_10.txt",
     "size": 10000,
-    "time_ms": 84.88130400000671,
+    "time_ms": 96.33770000004915,
     "recursive_calls": 8191,
     "verified": true,
     "distance_calcs": 12975,
